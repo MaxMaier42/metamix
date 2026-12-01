@@ -128,6 +128,10 @@ sel_flexpb <- function(y, sd, grp, M, steps = c(0.9, 0.95), one_sided = TRUE,
   if(gap_min < 0){
     stop("gap_min must be >= 0.")
   }
+  # gap_min only applies to the gap prior
+  if(mean_prior != "gap"){
+    gap_min <- 0
+  }
 
   if(steps[1] <= .5 & !one_sided){
     stop("all cutoffs must be larger .5 for two-sided selection.")

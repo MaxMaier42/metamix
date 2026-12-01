@@ -29,59 +29,59 @@ static constexpr std::array<const char*, 83> locations_array__ =
   " (in 'string', line 19, column 2 to column 25)",
   " (in 'string', line 20, column 2 to column 19)",
   " (in 'string', line 23, column 2 to column 15)",
-  " (in 'string', line 62, column 2 to column 31)",
-  " (in 'string', line 63, column 2 to column 31)",
-  " (in 'string', line 64, column 2 to column 18)",
-  " (in 'string', line 65, column 2 to column 19)",
+  " (in 'string', line 64, column 2 to column 31)",
+  " (in 'string', line 65, column 2 to column 31)",
+  " (in 'string', line 66, column 2 to column 18)",
+  " (in 'string', line 67, column 2 to column 19)",
   " (in 'string', line 24, column 2 to column 14)",
   " (in 'string', line 25, column 17 to column 47)",
   " (in 'string', line 25, column 2 to column 47)",
-  " (in 'string', line 68, column 11 to column 12)",
-  " (in 'string', line 68, column 4 to column 26)",
-  " (in 'string', line 71, column 6 to column 88)",
-  " (in 'string', line 70, column 19 to line 72, column 5)",
-  " (in 'string', line 70, column 4 to line 72, column 5)",
-  " (in 'string', line 75, column 6 to column 77)",
-  " (in 'string', line 74, column 19 to line 76, column 5)",
-  " (in 'string', line 74, column 4 to line 76, column 5)",
-  " (in 'string', line 67, column 17 to line 77, column 3)",
-  " (in 'string', line 67, column 2 to line 77, column 3)",
-  " (in 'string', line 81, column 4 to column 43)",
-  " (in 'string', line 84, column 11 to column 12)",
-  " (in 'string', line 84, column 4 to column 22)",
-  " (in 'string', line 86, column 6 to column 49)",
-  " (in 'string', line 85, column 19 to line 87, column 5)",
-  " (in 'string', line 85, column 4 to line 87, column 5)",
-  " (in 'string', line 88, column 4 to column 37)",
-  " (in 'string', line 89, column 4 to column 45)",
-  " (in 'string', line 91, column 4 to column 35)",
-  " (in 'string', line 93, column 4 to column 86)",
-  " (in 'string', line 79, column 17 to line 94, column 3)",
-  " (in 'string', line 79, column 2 to line 94, column 3)",
+  " (in 'string', line 70, column 11 to column 12)",
+  " (in 'string', line 70, column 4 to column 26)",
+  " (in 'string', line 73, column 6 to column 88)",
+  " (in 'string', line 72, column 19 to line 74, column 5)",
+  " (in 'string', line 72, column 4 to line 74, column 5)",
+  " (in 'string', line 77, column 6 to column 77)",
+  " (in 'string', line 76, column 19 to line 78, column 5)",
+  " (in 'string', line 76, column 4 to line 78, column 5)",
+  " (in 'string', line 69, column 17 to line 79, column 3)",
+  " (in 'string', line 69, column 2 to line 79, column 3)",
+  " (in 'string', line 83, column 4 to column 43)",
+  " (in 'string', line 86, column 11 to column 12)",
+  " (in 'string', line 86, column 4 to column 22)",
+  " (in 'string', line 88, column 6 to column 49)",
+  " (in 'string', line 87, column 19 to line 89, column 5)",
+  " (in 'string', line 87, column 4 to line 89, column 5)",
+  " (in 'string', line 90, column 4 to column 37)",
+  " (in 'string', line 91, column 4 to column 45)",
+  " (in 'string', line 93, column 4 to column 35)",
+  " (in 'string', line 95, column 4 to column 86)",
+  " (in 'string', line 81, column 17 to line 96, column 3)",
+  " (in 'string', line 81, column 2 to line 96, column 3)",
   " (in 'string', line 29, column 9 to column 10)",
   " (in 'string', line 29, column 2 to column 35)",
-  " (in 'string', line 43, column 4 to column 41)",
-  " (in 'string', line 39, column 9 to line 44, column 3)",
+  " (in 'string', line 44, column 4 to column 57)",
+  " (in 'string', line 39, column 9 to line 45, column 3)",
   " (in 'string', line 35, column 4 to column 42)",
   " (in 'string', line 36, column 4 to column 62)",
   " (in 'string', line 38, column 6 to column 77)",
   " (in 'string', line 37, column 4 to line 38, column 77)",
   " (in 'string', line 31, column 26 to line 39, column 3)",
-  " (in 'string', line 31, column 2 to line 44, column 3)",
-  " (in 'string', line 49, column 4 to column 43)",
-  " (in 'string', line 48, column 9 to line 50, column 3)",
-  " (in 'string', line 47, column 4 to column 56)",
-  " (in 'string', line 46, column 30 to line 48, column 3)",
-  " (in 'string', line 46, column 2 to line 50, column 3)",
-  " (in 'string', line 51, column 2 to column 53)",
-  " (in 'string', line 54, column 11 to column 12)",
-  " (in 'string', line 54, column 4 to column 30)",
-  " (in 'string', line 56, column 8 to column 67)",
-  " (in 'string', line 55, column 19 to line 57, column 7)",
-  " (in 'string', line 55, column 6 to line 57, column 7)",
-  " (in 'string', line 58, column 6 to column 33)",
-  " (in 'string', line 53, column 17 to line 59, column 3)",
-  " (in 'string', line 53, column 2 to line 59, column 3)",
+  " (in 'string', line 31, column 2 to line 45, column 3)",
+  " (in 'string', line 51, column 4 to column 56)",
+  " (in 'string', line 49, column 9 to line 52, column 3)",
+  " (in 'string', line 48, column 4 to column 56)",
+  " (in 'string', line 47, column 30 to line 49, column 3)",
+  " (in 'string', line 47, column 2 to line 52, column 3)",
+  " (in 'string', line 53, column 2 to column 53)",
+  " (in 'string', line 56, column 11 to column 12)",
+  " (in 'string', line 56, column 4 to column 30)",
+  " (in 'string', line 58, column 8 to column 67)",
+  " (in 'string', line 57, column 19 to line 59, column 7)",
+  " (in 'string', line 57, column 6 to line 59, column 7)",
+  " (in 'string', line 60, column 6 to column 33)",
+  " (in 'string', line 55, column 17 to line 61, column 3)",
+  " (in 'string', line 55, column 2 to line 61, column 3)",
   " (in 'string', line 2, column 2 to column 17)",
   " (in 'string', line 3, column 9 to column 10)",
   " (in 'string', line 3, column 2 to column 14)",
@@ -101,11 +101,11 @@ static constexpr std::array<const char*, 83> locations_array__ =
   " (in 'string', line 19, column 18 to column 19)",
   " (in 'string', line 20, column 10 to column 11)",
   " (in 'string', line 23, column 9 to column 10)",
-  " (in 'string', line 62, column 9 to column 10)",
-  " (in 'string', line 63, column 9 to column 10)",
-  " (in 'string', line 63, column 12 to column 13)",
   " (in 'string', line 64, column 9 to column 10)",
-  " (in 'string', line 65, column 9 to column 10)"};
+  " (in 'string', line 65, column 9 to column 10)",
+  " (in 'string', line 65, column 12 to column 13)",
+  " (in 'string', line 66, column 9 to column 10)",
+  " (in 'string', line 67, column 9 to column 10)"};
 #include <stan_meta_header.hpp>
 class model_random_effects_mix final : public model_base_crtp<model_random_effects_mix> {
 private:
@@ -393,7 +393,8 @@ public:
           }
         } else {
           current_statement__ = 37;
-          lp_accum__.add(stan::math::normal_lpdf<false>(mu, 0, mu_sd));
+          lp_accum__.add((stan::math::normal_lpdf<false>(mu, 0, mu_sd) +
+            stan::math::lgamma((M + 1))));
         }
         current_statement__ = 49;
         if (stan::math::logical_eq(use_inv_gamma_tau, 1)) {
@@ -402,7 +403,8 @@ public:
                            tau_beta));
         } else {
           current_statement__ = 45;
-          lp_accum__.add(stan::math::normal_lpdf<false>(tau, 0, tau_sd));
+          lp_accum__.add((stan::math::normal_lpdf<false>(tau, 0, tau_sd) + (M
+            * stan::math::log(2))));
         }
         current_statement__ = 50;
         lp_accum__.add(stan::math::dirichlet_lpdf<false>(theta,
@@ -515,7 +517,8 @@ public:
           }
         } else {
           current_statement__ = 37;
-          lp_accum__.add(stan::math::normal_lpdf<false>(mu, 0, mu_sd));
+          lp_accum__.add((stan::math::normal_lpdf<false>(mu, 0, mu_sd) +
+            stan::math::lgamma((M + 1))));
         }
         current_statement__ = 49;
         if (stan::math::logical_eq(use_inv_gamma_tau, 1)) {
@@ -524,7 +527,8 @@ public:
                            tau_beta));
         } else {
           current_statement__ = 45;
-          lp_accum__.add(stan::math::normal_lpdf<false>(tau, 0, tau_sd));
+          lp_accum__.add((stan::math::normal_lpdf<false>(tau, 0, tau_sd) + (M
+            * stan::math::log(2))));
         }
         current_statement__ = 50;
         lp_accum__.add(stan::math::dirichlet_lpdf<false>(theta,

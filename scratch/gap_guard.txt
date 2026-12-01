@@ -1,0 +1,4 @@
+  # gap_min only applies to the gap prior
+  if(mean_prior != "gap"){
+    gap_min <- 0
+  }

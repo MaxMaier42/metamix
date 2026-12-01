@@ -128,6 +128,10 @@ re_mix <- function(y, sd, M, mu_sd = 1, tau_sd = 0.2,
   if(gap_min < 0){
     stop("gap_min must be >= 0.")
   }
+  # gap_min only applies to the gap prior
+  if(mean_prior != "gap"){
+    gap_min <- 0
+  }
   if(!is.numeric(M) || length(M) != 1 || is.na(M) || M < 1 || M != round(M)){
     stop("M must be a single positive integer.")
   }

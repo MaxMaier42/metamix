@@ -1,0 +1,4 @@
+
+# gap_min is ignored under the normal prior (it is set to 0 inside the R functions)
+fit <- suppressWarnings(do.call(re_mix, c(list(y, se, M = 3, gap_min = 0.3, prior_only = TRUE), mcmc)))
+cat("re_mix  default priors with gap_min = 0.3, M = 3:            ", logml(fit), " expected 0\n")
