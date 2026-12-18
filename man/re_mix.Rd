@@ -18,6 +18,7 @@ re_mix(
   tau_alpha = 2.5,
   tau_beta = 0.15,
   prior_only = FALSE,
+  comp_prior_rate = 0.5,
   ...
 )
 }
@@ -65,6 +66,12 @@ to \verb{[gap_min, Inf)} (only used when \code{mean_prior = "gap"}). Defaults to
 
 \item{prior_only}{if \code{TRUE}, the data are ignored and the prior distribution
 is sampled instead (useful for prior predictive checks).}
+
+\item{comp_prior_rate}{rate of the Poisson prior on the number of mixture
+components \code{M}, either \code{0.5} (default) or \code{1}. It does not change the
+posterior distribution of the parameters, only the marginal likelihood
+obtained by bridge sampling, when comparing different numbers of mixture
+components. See the section 'Model comparison' in \code{vignette("nudging")}.}
 
 \item{...}{further arguments passed to \code{\link[rstan:stanmodel-method-sampling]{rstan::sampling()}}, e.g. \code{chains},
 \code{iter}, \code{cores}, \code{seed}, \code{refresh} or \code{control}.}

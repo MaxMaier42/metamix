@@ -25,7 +25,9 @@ test_that("no publication bias selected", {
     fit2pb  = bridge2pb$logml
   )
 
-  # Convert to posterior model probabilities
+  # Convert to posterior model probabilities. The bridge sampling results
+  # already contain the Poisson(0.5) prior weight of the number of components
+  # (default comp_prior_rate = 0.5), so they are only normalised.
   logml_shifted <- logmls - max(logmls)  # for numerical stability
   mls <- exp(logml_shifted)
   pmp <- mls / sum(mls)
@@ -69,7 +71,9 @@ test_that("publication bias two mixture selected", {
     fit3pb  = bridge3pb$logml
   )
 
-  # Compute posterior model probabilities (assuming equal priors)
+  # Compute posterior model probabilities. The bridge sampling results already
+  # contain the Poisson(0.5) prior weight of the number of components (default
+  # comp_prior_rate = 0.5), so they are only normalised.
   logml_shifted <- logmls - max(logmls)  # numerical stability
   mls <- exp(logml_shifted)
   pmp <- mls / sum(mls)

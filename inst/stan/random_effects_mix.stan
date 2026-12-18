@@ -12,6 +12,7 @@ data {
   real gap_meanlog; // log-scale location of repulsive lognormal gap prior (used when use_gap_prior = 1)
   real<lower=0> gap_sdlog; // log-scale SD of repulsive lognormal gap prior (used when use_gap_prior = 1)
   real<lower=0> gap_min; // hard lower floor on the gaps between adjacent means (0 = no floor)
+  real<lower=0> comp_prior_rate; // rate of the Poisson prior on the number of components M
 }
 
 parameters {
@@ -58,6 +59,9 @@ model {
   }
 
   target += dirichlet_lpdf(theta | rep_vector(1, M));
+
+  // --- prior on the number of components M: Poisson(comp_prior_rate) weight ---
+  target += M * log(comp_prior_rate) - lgamma(M + 1);
 
   // Model for observed data
   for (i in 1:K) {

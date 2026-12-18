@@ -16,6 +16,7 @@ data {
   real gap_meanlog; // log-scale location of repulsive lognormal gap prior (used when use_gap_prior = 1)
   real<lower=0> gap_sdlog; // log-scale SD of repulsive lognormal gap prior (used when use_gap_prior = 1)
   real<lower=0> gap_min; // hard lower floor on the gaps between adjacent means (0 = no floor)
+  real<lower=0> comp_prior_rate; // rate of the Poisson prior on the number of components M
 }
 
 parameters {
@@ -61,10 +62,13 @@ model {
   target += dirichlet_lpdf(omega_raw | rep_vector(1, n_step+1));
   target += dirichlet_lpdf(theta | rep_vector(1, M));
 
+  // --- prior on the number of components M: Poisson(comp_prior_rate) weight ---
+  target += M * log(comp_prior_rate) - lgamma(M + 1);
+
   // Model for observed data
   for (i in 1:K) {
     vector[M] lps = log_theta;
-    
+
     if(one_sided == 1){
       if(n_step == 1){
         for(m in 1:M){
@@ -140,7 +144,7 @@ generated quantities {
       posterior_probs[i, m] = exp(log_weights[m] - log_sum_exp(log_weights));
     }
   }
-  
+
   // Calculate average omega for each component
   // weighted by marginal likelihood of each study under that component
   // Calculate avg_omega[m] using inverse-omega weighting to undo selection
@@ -169,8 +173,8 @@ generated quantities {
     }
     theta_preselection = theta_adjusted / sum(theta_adjusted);  // Renormalize to simplex
   }
-  
-  
+
+
     int filled = 0;
     int max_attempts = 50 * K;   // Safety cap; adjust if acceptance low
     int attempts = 0;
@@ -179,7 +183,7 @@ generated quantities {
 
       // 1) Sample component from mixture weights (NOT posterior_probs[i])
       int component = categorical_rng(theta_preselection);
-    
+
       // 2) Sample a study index i conditional on component
       //    (preserves component-specific variance distribution empirically)
       vector[K] p_i;

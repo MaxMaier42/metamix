@@ -22,6 +22,7 @@ sel_flexpb(
   tau_beta = 0.15,
   unselected = NULL,
   prior_only = FALSE,
+  comp_prior_rate = 0.5,
   ...
 )
 }
@@ -91,6 +92,12 @@ selection model is estimated only for the remaining groups (e.g.
 
 \item{prior_only}{if \code{TRUE}, the data are ignored and the prior distribution
 is sampled instead (useful for prior predictive checks).}
+
+\item{comp_prior_rate}{rate of the Poisson prior on the number of mixture
+components \code{M}, either \code{0.5} (default) or \code{1}. It does not change the
+posterior distribution of the parameters, only the marginal likelihood
+obtained by bridge sampling, when comparing different numbers of mixture
+components. See the section 'Model comparison' in \code{vignette("nudging")}.}
 
 \item{...}{further arguments passed to \code{\link[rstan:stanmodel-method-sampling]{rstan::sampling()}}, e.g. \code{chains},
 \code{iter}, \code{cores}, \code{seed}, \code{refresh} or \code{control}.}

@@ -105,6 +105,25 @@ test_that("without publication bias the simplest model is preferred", {
   expect_equal(names(which.max(p)), "re_mix1")
 })
 
+test_that("bridge sampling of a prior-only fit returns the Poisson weight of M", {
+  skip_on_cran()
+  skip_if_not_installed("bridgesampling")
+
+  # Without data the marginal likelihood is the integral of the priors (1,
+  # because they are normalised) times the Poisson weight rate^M / M!, so the
+  # log marginal likelihood must be M * log(rate) - lgamma(M + 1).
+  # Data are passed but ignored because prior_only = TRUE.
+  y  <- c(0.1, 0.2)
+  sd <- c(0.1, 0.1)
+  for (rate in c(0.5, 1)) {
+    fit <- suppressWarnings(re_mix(y, sd, M = 2, prior_only = TRUE, comp_prior_rate = rate,
+                                   chains = 2, iter = 4000, warmup = 1000, cores = 2,
+                                   seed = 1, refresh = 0))
+    logml <- bridgesampling::bridge_sampler(fit, silent = TRUE)$logml
+    expect_lt(abs(logml - (2 * log(rate) - lgamma(2 + 1))), 0.1)
+  }
+})
+
 test_that("sel_flexpb with an unselected group corrects bias in the other group", {
   skip_on_cran()
   skip_if_not_installed("bridgesampling")

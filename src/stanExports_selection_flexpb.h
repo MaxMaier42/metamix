@@ -22,158 +22,159 @@ namespace model_selection_flexpb_namespace {
 using stan::model::model_base_crtp;
 using namespace stan::math;
 stan::math::profile_map profiles__;
-static constexpr std::array<const char*, 192> locations_array__ =
+static constexpr std::array<const char*, 194> locations_array__ =
   {" (found before start of program)",
-  " (in 'string', line 24, column 2 to column 11)",
-  " (in 'string', line 25, column 2 to column 36)",
-  " (in 'string', line 26, column 2 to column 25)",
-  " (in 'string', line 27, column 2 to column 39)",
-  " (in 'string', line 28, column 2 to column 19)",
-  " (in 'string', line 31, column 2 to column 36)",
-  " (in 'string', line 32, column 2 to column 15)",
-  " (in 'string', line 126, column 2 to column 31)",
-  " (in 'string', line 127, column 2 to column 31)",
-  " (in 'string', line 128, column 2 to column 18)",
-  " (in 'string', line 129, column 2 to column 19)",
-  " (in 'string', line 130, column 2 to column 22)",
-  " (in 'string', line 131, column 2 to column 32)",
-  " (in 'string', line 168, column 4 to column 19)",
-  " (in 'string', line 169, column 4 to column 30)",
-  " (in 'string', line 170, column 4 to column 21)",
-  " (in 'string', line 33, column 2 to column 14)",
-  " (in 'string', line 34, column 17 to column 47)",
-  " (in 'string', line 34, column 2 to column 47)",
-  " (in 'string', line 42, column 6 to column 45)",
-  " (in 'string', line 40, column 6 to column 46)",
-  " (in 'string', line 39, column 4 to line 42, column 45)",
-  " (in 'string', line 38, column 17 to line 43, column 3)",
-  " (in 'string', line 38, column 2 to line 43, column 3)",
-  " (in 'string', line 133, column 11 to column 12)",
-  " (in 'string', line 133, column 4 to column 26)",
-  " (in 'string', line 136, column 6 to column 88)",
-  " (in 'string', line 135, column 19 to line 137, column 5)",
-  " (in 'string', line 135, column 4 to line 137, column 5)",
-  " (in 'string', line 140, column 6 to column 77)",
-  " (in 'string', line 139, column 19 to line 141, column 5)",
-  " (in 'string', line 139, column 4 to line 141, column 5)",
-  " (in 'string', line 132, column 17 to line 142, column 3)",
-  " (in 'string', line 132, column 2 to line 142, column 3)",
-  " (in 'string', line 152, column 6 to column 19)",
-  " (in 'string', line 153, column 6 to column 19)",
-  " (in 'string', line 155, column 8 to column 39)",
-  " (in 'string', line 156, column 8 to column 17)",
-  " (in 'string', line 157, column 8 to column 39)",
-  " (in 'string', line 154, column 21 to line 158, column 7)",
-  " (in 'string', line 154, column 6 to line 158, column 7)",
-  " (in 'string', line 159, column 6 to column 31)",
-  " (in 'string', line 151, column 19 to line 160, column 5)",
-  " (in 'string', line 151, column 4 to line 160, column 5)",
-  " (in 'string', line 162, column 11 to column 12)",
-  " (in 'string', line 162, column 4 to column 29)",
-  " (in 'string', line 164, column 6 to column 50)",
-  " (in 'string', line 163, column 19 to line 165, column 5)",
-  " (in 'string', line 163, column 4 to line 165, column 5)",
-  " (in 'string', line 166, column 4 to column 62)",
-  " (in 'string', line 150, column 9 to line 167, column 3)",
-  " (in 'string', line 148, column 19 to column 38)",
-  " (in 'string', line 148, column 4 to column 38)",
-  " (in 'string', line 149, column 4 to column 31)",
-  " (in 'string', line 146, column 14 to line 150, column 3)",
-  " (in 'string', line 146, column 2 to line 167, column 3)",
-  " (in 'string', line 172, column 6 to column 20)",
-  " (in 'string', line 174, column 6 to column 58)",
-  " (in 'string', line 177, column 13 to column 14)",
-  " (in 'string', line 177, column 6 to column 20)",
-  " (in 'string', line 178, column 21 to column 60)",
-  " (in 'string', line 178, column 6 to column 60)",
-  " (in 'string', line 179, column 6 to column 27)",
-  " (in 'string', line 180, column 6 to column 35)",
-  " (in 'string', line 182, column 6 to column 55)",
-  " (in 'string', line 183, column 6 to column 58)",
-  " (in 'string', line 184, column 6 to column 37)",
-  " (in 'string', line 186, column 6 to column 40)",
-  " (in 'string', line 188, column 8 to column 19)",
-  " (in 'string', line 187, column 26 to line 189, column 7)",
-  " (in 'string', line 187, column 6 to line 189, column 7)",
-  " (in 'string', line 191, column 6 to column 27)",
-  " (in 'string', line 194, column 10 to column 28)",
-  " (in 'string', line 193, column 8 to line 194, column 28)",
-  " (in 'string', line 192, column 26 to line 195, column 7)",
-  " (in 'string', line 192, column 6 to line 195, column 7)",
-  " (in 'string', line 197, column 6 to column 50)",
-  " (in 'string', line 205, column 10 to column 22)",
-  " (in 'string', line 206, column 10 to column 38)",
-  " (in 'string', line 207, column 10 to column 40)",
-  " (in 'string', line 204, column 42 to line 208, column 9)",
-  " (in 'string', line 204, column 8 to line 208, column 9)",
-  " (in 'string', line 203, column 13 to line 209, column 7)",
-  " (in 'string', line 200, column 8 to column 20)",
-  " (in 'string', line 201, column 8 to column 36)",
-  " (in 'string', line 202, column 8 to column 38)",
-  " (in 'string', line 198, column 25 to line 203, column 7)",
-  " (in 'string', line 198, column 6 to line 209, column 7)",
-  " (in 'string', line 171, column 50 to line 210, column 5)",
-  " (in 'string', line 171, column 4 to line 210, column 5)",
-  " (in 'string', line 213, column 8 to column 34)",
-  " (in 'string', line 212, column 6 to line 213, column 34)",
-  " (in 'string', line 211, column 20 to line 214, column 5)",
-  " (in 'string', line 211, column 4 to line 214, column 5)",
-  " (in 'string', line 46, column 9 to column 10)",
-  " (in 'string', line 46, column 2 to column 35)",
-  " (in 'string', line 57, column 4 to column 57)",
-  " (in 'string', line 54, column 9 to line 58, column 3)",
-  " (in 'string', line 50, column 4 to column 42)",
-  " (in 'string', line 51, column 4 to column 62)",
-  " (in 'string', line 53, column 6 to column 77)",
-  " (in 'string', line 52, column 4 to line 53, column 77)",
-  " (in 'string', line 49, column 26 to line 54, column 3)",
-  " (in 'string', line 49, column 2 to line 58, column 3)",
-  " (in 'string', line 64, column 4 to column 56)",
-  " (in 'string', line 62, column 9 to line 65, column 3)",
-  " (in 'string', line 61, column 4 to column 56)",
-  " (in 'string', line 60, column 30 to line 62, column 3)",
-  " (in 'string', line 60, column 2 to line 65, column 3)",
-  " (in 'string', line 67, column 4 to column 69)",
-  " (in 'string', line 66, column 2 to line 67, column 69)",
-  " (in 'string', line 68, column 2 to column 53)",
-  " (in 'string', line 71, column 11 to column 12)",
-  " (in 'string', line 71, column 4 to column 30)",
-  " (in 'string', line 72, column 4 to column 19)",
-  " (in 'string', line 76, column 10 to column 69)",
-  " (in 'string', line 77, column 10 to column 40)",
-  " (in 'string', line 78, column 10 to line 81, column 14)",
-  " (in 'string', line 75, column 21 to line 82, column 9)",
-  " (in 'string', line 75, column 8 to line 82, column 9)",
-  " (in 'string', line 74, column 21 to line 83, column 7)",
-  " (in 'string', line 74, column 6 to line 83, column 7)",
-  " (in 'string', line 86, column 10 to column 69)",
-  " (in 'string', line 87, column 10 to column 40)",
-  " (in 'string', line 88, column 10 to line 92, column 14)",
-  " (in 'string', line 85, column 21 to line 93, column 9)",
-  " (in 'string', line 85, column 8 to line 93, column 9)",
-  " (in 'string', line 84, column 21 to line 94, column 7)",
-  " (in 'string', line 84, column 6 to line 94, column 7)",
-  " (in 'string', line 73, column 22 to line 95, column 5)",
-  " (in 'string', line 73, column 4 to line 95, column 5)",
-  " (in 'string', line 99, column 10 to column 69)",
-  " (in 'string', line 100, column 10 to column 40)",
-  " (in 'string', line 101, column 10 to line 105, column 15)",
-  " (in 'string', line 98, column 21 to line 106, column 9)",
-  " (in 'string', line 98, column 8 to line 106, column 9)",
-  " (in 'string', line 97, column 21 to line 107, column 7)",
-  " (in 'string', line 97, column 6 to line 107, column 7)",
-  " (in 'string', line 110, column 10 to column 69)",
-  " (in 'string', line 111, column 10 to column 40)",
-  " (in 'string', line 112, column 10 to line 118, column 14)",
-  " (in 'string', line 109, column 21 to line 119, column 9)",
-  " (in 'string', line 109, column 8 to line 119, column 9)",
-  " (in 'string', line 108, column 21 to line 120, column 7)",
-  " (in 'string', line 108, column 6 to line 120, column 7)",
-  " (in 'string', line 96, column 22 to line 121, column 5)",
-  " (in 'string', line 96, column 4 to line 121, column 5)",
-  " (in 'string', line 122, column 4 to column 31)",
-  " (in 'string', line 70, column 17 to line 123, column 3)",
-  " (in 'string', line 70, column 2 to line 123, column 3)",
+  " (in 'string', line 25, column 2 to column 11)",
+  " (in 'string', line 26, column 2 to column 36)",
+  " (in 'string', line 27, column 2 to column 25)",
+  " (in 'string', line 28, column 2 to column 39)",
+  " (in 'string', line 29, column 2 to column 19)",
+  " (in 'string', line 32, column 2 to column 36)",
+  " (in 'string', line 33, column 2 to column 15)",
+  " (in 'string', line 129, column 2 to column 31)",
+  " (in 'string', line 130, column 2 to column 31)",
+  " (in 'string', line 131, column 2 to column 18)",
+  " (in 'string', line 132, column 2 to column 19)",
+  " (in 'string', line 133, column 2 to column 22)",
+  " (in 'string', line 134, column 2 to column 32)",
+  " (in 'string', line 171, column 4 to column 19)",
+  " (in 'string', line 172, column 4 to column 30)",
+  " (in 'string', line 173, column 4 to column 21)",
+  " (in 'string', line 34, column 2 to column 14)",
+  " (in 'string', line 35, column 17 to column 47)",
+  " (in 'string', line 35, column 2 to column 47)",
+  " (in 'string', line 43, column 6 to column 45)",
+  " (in 'string', line 41, column 6 to column 46)",
+  " (in 'string', line 40, column 4 to line 43, column 45)",
+  " (in 'string', line 39, column 17 to line 44, column 3)",
+  " (in 'string', line 39, column 2 to line 44, column 3)",
+  " (in 'string', line 136, column 11 to column 12)",
+  " (in 'string', line 136, column 4 to column 26)",
+  " (in 'string', line 139, column 6 to column 88)",
+  " (in 'string', line 138, column 19 to line 140, column 5)",
+  " (in 'string', line 138, column 4 to line 140, column 5)",
+  " (in 'string', line 143, column 6 to column 77)",
+  " (in 'string', line 142, column 19 to line 144, column 5)",
+  " (in 'string', line 142, column 4 to line 144, column 5)",
+  " (in 'string', line 135, column 17 to line 145, column 3)",
+  " (in 'string', line 135, column 2 to line 145, column 3)",
+  " (in 'string', line 155, column 6 to column 19)",
+  " (in 'string', line 156, column 6 to column 19)",
+  " (in 'string', line 158, column 8 to column 39)",
+  " (in 'string', line 159, column 8 to column 17)",
+  " (in 'string', line 160, column 8 to column 39)",
+  " (in 'string', line 157, column 21 to line 161, column 7)",
+  " (in 'string', line 157, column 6 to line 161, column 7)",
+  " (in 'string', line 162, column 6 to column 31)",
+  " (in 'string', line 154, column 19 to line 163, column 5)",
+  " (in 'string', line 154, column 4 to line 163, column 5)",
+  " (in 'string', line 165, column 11 to column 12)",
+  " (in 'string', line 165, column 4 to column 29)",
+  " (in 'string', line 167, column 6 to column 50)",
+  " (in 'string', line 166, column 19 to line 168, column 5)",
+  " (in 'string', line 166, column 4 to line 168, column 5)",
+  " (in 'string', line 169, column 4 to column 62)",
+  " (in 'string', line 153, column 9 to line 170, column 3)",
+  " (in 'string', line 151, column 19 to column 38)",
+  " (in 'string', line 151, column 4 to column 38)",
+  " (in 'string', line 152, column 4 to column 31)",
+  " (in 'string', line 149, column 14 to line 153, column 3)",
+  " (in 'string', line 149, column 2 to line 170, column 3)",
+  " (in 'string', line 175, column 6 to column 20)",
+  " (in 'string', line 177, column 6 to column 58)",
+  " (in 'string', line 180, column 13 to column 14)",
+  " (in 'string', line 180, column 6 to column 20)",
+  " (in 'string', line 181, column 21 to column 60)",
+  " (in 'string', line 181, column 6 to column 60)",
+  " (in 'string', line 182, column 6 to column 27)",
+  " (in 'string', line 183, column 6 to column 35)",
+  " (in 'string', line 185, column 6 to column 55)",
+  " (in 'string', line 186, column 6 to column 58)",
+  " (in 'string', line 187, column 6 to column 37)",
+  " (in 'string', line 189, column 6 to column 40)",
+  " (in 'string', line 191, column 8 to column 19)",
+  " (in 'string', line 190, column 26 to line 192, column 7)",
+  " (in 'string', line 190, column 6 to line 192, column 7)",
+  " (in 'string', line 194, column 6 to column 27)",
+  " (in 'string', line 197, column 10 to column 28)",
+  " (in 'string', line 196, column 8 to line 197, column 28)",
+  " (in 'string', line 195, column 26 to line 198, column 7)",
+  " (in 'string', line 195, column 6 to line 198, column 7)",
+  " (in 'string', line 200, column 6 to column 50)",
+  " (in 'string', line 208, column 10 to column 22)",
+  " (in 'string', line 209, column 10 to column 38)",
+  " (in 'string', line 210, column 10 to column 40)",
+  " (in 'string', line 207, column 42 to line 211, column 9)",
+  " (in 'string', line 207, column 8 to line 211, column 9)",
+  " (in 'string', line 206, column 13 to line 212, column 7)",
+  " (in 'string', line 203, column 8 to column 20)",
+  " (in 'string', line 204, column 8 to column 36)",
+  " (in 'string', line 205, column 8 to column 38)",
+  " (in 'string', line 201, column 25 to line 206, column 7)",
+  " (in 'string', line 201, column 6 to line 212, column 7)",
+  " (in 'string', line 174, column 50 to line 213, column 5)",
+  " (in 'string', line 174, column 4 to line 213, column 5)",
+  " (in 'string', line 216, column 8 to column 34)",
+  " (in 'string', line 215, column 6 to line 216, column 34)",
+  " (in 'string', line 214, column 20 to line 217, column 5)",
+  " (in 'string', line 214, column 4 to line 217, column 5)",
+  " (in 'string', line 47, column 9 to column 10)",
+  " (in 'string', line 47, column 2 to column 35)",
+  " (in 'string', line 58, column 4 to column 57)",
+  " (in 'string', line 55, column 9 to line 59, column 3)",
+  " (in 'string', line 51, column 4 to column 42)",
+  " (in 'string', line 52, column 4 to column 62)",
+  " (in 'string', line 54, column 6 to column 77)",
+  " (in 'string', line 53, column 4 to line 54, column 77)",
+  " (in 'string', line 50, column 26 to line 55, column 3)",
+  " (in 'string', line 50, column 2 to line 59, column 3)",
+  " (in 'string', line 65, column 4 to column 56)",
+  " (in 'string', line 63, column 9 to line 66, column 3)",
+  " (in 'string', line 62, column 4 to column 56)",
+  " (in 'string', line 61, column 30 to line 63, column 3)",
+  " (in 'string', line 61, column 2 to line 66, column 3)",
+  " (in 'string', line 68, column 4 to column 69)",
+  " (in 'string', line 67, column 2 to line 68, column 69)",
+  " (in 'string', line 69, column 2 to column 53)",
+  " (in 'string', line 71, column 2 to column 53)",
+  " (in 'string', line 74, column 11 to column 12)",
+  " (in 'string', line 74, column 4 to column 30)",
+  " (in 'string', line 75, column 4 to column 19)",
+  " (in 'string', line 79, column 10 to column 69)",
+  " (in 'string', line 80, column 10 to column 40)",
+  " (in 'string', line 81, column 10 to line 84, column 14)",
+  " (in 'string', line 78, column 21 to line 85, column 9)",
+  " (in 'string', line 78, column 8 to line 85, column 9)",
+  " (in 'string', line 77, column 21 to line 86, column 7)",
+  " (in 'string', line 77, column 6 to line 86, column 7)",
+  " (in 'string', line 89, column 10 to column 69)",
+  " (in 'string', line 90, column 10 to column 40)",
+  " (in 'string', line 91, column 10 to line 95, column 14)",
+  " (in 'string', line 88, column 21 to line 96, column 9)",
+  " (in 'string', line 88, column 8 to line 96, column 9)",
+  " (in 'string', line 87, column 21 to line 97, column 7)",
+  " (in 'string', line 87, column 6 to line 97, column 7)",
+  " (in 'string', line 76, column 22 to line 98, column 5)",
+  " (in 'string', line 76, column 4 to line 98, column 5)",
+  " (in 'string', line 102, column 10 to column 69)",
+  " (in 'string', line 103, column 10 to column 40)",
+  " (in 'string', line 104, column 10 to line 108, column 15)",
+  " (in 'string', line 101, column 21 to line 109, column 9)",
+  " (in 'string', line 101, column 8 to line 109, column 9)",
+  " (in 'string', line 100, column 21 to line 110, column 7)",
+  " (in 'string', line 100, column 6 to line 110, column 7)",
+  " (in 'string', line 113, column 10 to column 69)",
+  " (in 'string', line 114, column 10 to column 40)",
+  " (in 'string', line 115, column 10 to line 121, column 14)",
+  " (in 'string', line 112, column 21 to line 122, column 9)",
+  " (in 'string', line 112, column 8 to line 122, column 9)",
+  " (in 'string', line 111, column 21 to line 123, column 7)",
+  " (in 'string', line 111, column 6 to line 123, column 7)",
+  " (in 'string', line 99, column 22 to line 124, column 5)",
+  " (in 'string', line 99, column 4 to line 124, column 5)",
+  " (in 'string', line 125, column 4 to column 31)",
+  " (in 'string', line 73, column 17 to line 126, column 3)",
+  " (in 'string', line 73, column 2 to line 126, column 3)",
   " (in 'string', line 2, column 2 to column 33)",
   " (in 'string', line 3, column 2 to column 17)",
   " (in 'string', line 4, column 2 to column 17)",
@@ -200,21 +201,22 @@ static constexpr std::array<const char*, 192> locations_array__ =
   " (in 'string', line 20, column 2 to column 24)",
   " (in 'string', line 21, column 8 to column 9)",
   " (in 'string', line 21, column 2 to column 42)",
-  " (in 'string', line 25, column 24 to column 27)",
-  " (in 'string', line 26, column 18 to column 19)",
-  " (in 'string', line 27, column 8 to column 9)",
-  " (in 'string', line 27, column 19 to column 27)",
-  " (in 'string', line 28, column 10 to column 11)",
-  " (in 'string', line 31, column 8 to column 9)",
-  " (in 'string', line 31, column 18 to column 28)",
-  " (in 'string', line 32, column 9 to column 10)",
-  " (in 'string', line 126, column 9 to column 10)",
-  " (in 'string', line 127, column 9 to column 10)",
-  " (in 'string', line 127, column 12 to column 13)",
-  " (in 'string', line 128, column 9 to column 10)",
+  " (in 'string', line 22, column 2 to column 32)",
+  " (in 'string', line 26, column 24 to column 27)",
+  " (in 'string', line 27, column 18 to column 19)",
+  " (in 'string', line 28, column 8 to column 9)",
+  " (in 'string', line 28, column 19 to column 27)",
+  " (in 'string', line 29, column 10 to column 11)",
+  " (in 'string', line 32, column 8 to column 9)",
+  " (in 'string', line 32, column 18 to column 28)",
+  " (in 'string', line 33, column 9 to column 10)",
   " (in 'string', line 129, column 9 to column 10)",
   " (in 'string', line 130, column 9 to column 10)",
-  " (in 'string', line 131, column 10 to column 11)"};
+  " (in 'string', line 130, column 12 to column 13)",
+  " (in 'string', line 131, column 9 to column 10)",
+  " (in 'string', line 132, column 9 to column 10)",
+  " (in 'string', line 133, column 9 to column 10)",
+  " (in 'string', line 134, column 10 to column 11)"};
 #include <stan_meta_header.hpp>
 class model_selection_flexpb final : public model_base_crtp<model_selection_flexpb> {
 private:
@@ -238,6 +240,7 @@ private:
   double gap_sdlog;
   double gap_min;
   std::vector<int> sel_free;
+  double comp_prior_rate;
   int mu_gap_1dim__;
   int omega_raw_2dim__;
   int omega_2dim__;
@@ -265,43 +268,43 @@ public:
     try {
       int pos__ = std::numeric_limits<int>::min();
       pos__ = 1;
-      current_statement__ = 151;
+      current_statement__ = 152;
       context__.validate_dims("data initialization", "n_step", "int",
         std::vector<size_t>{});
       n_step = std::numeric_limits<int>::min();
-      current_statement__ = 151;
-      n_step = context__.vals_i("n_step")[(1 - 1)];
-      current_statement__ = 151;
-      stan::math::check_greater_or_equal(function__, "n_step", n_step, 1);
-      current_statement__ = 151;
-      stan::math::check_less_or_equal(function__, "n_step", n_step, 2);
       current_statement__ = 152;
+      n_step = context__.vals_i("n_step")[(1 - 1)];
+      current_statement__ = 152;
+      stan::math::check_greater_or_equal(function__, "n_step", n_step, 1);
+      current_statement__ = 152;
+      stan::math::check_less_or_equal(function__, "n_step", n_step, 2);
+      current_statement__ = 153;
       context__.validate_dims("data initialization", "K", "int",
         std::vector<size_t>{});
       K = std::numeric_limits<int>::min();
-      current_statement__ = 152;
-      K = context__.vals_i("K")[(1 - 1)];
-      current_statement__ = 152;
-      stan::math::check_greater_or_equal(function__, "K", K, 0);
       current_statement__ = 153;
+      K = context__.vals_i("K")[(1 - 1)];
+      current_statement__ = 153;
+      stan::math::check_greater_or_equal(function__, "K", K, 0);
+      current_statement__ = 154;
       context__.validate_dims("data initialization", "M", "int",
         std::vector<size_t>{});
       M = std::numeric_limits<int>::min();
-      current_statement__ = 153;
-      M = context__.vals_i("M")[(1 - 1)];
-      current_statement__ = 153;
-      stan::math::check_greater_or_equal(function__, "M", M, 0);
       current_statement__ = 154;
+      M = context__.vals_i("M")[(1 - 1)];
+      current_statement__ = 154;
+      stan::math::check_greater_or_equal(function__, "M", M, 0);
+      current_statement__ = 155;
       context__.validate_dims("data initialization", "G", "int",
         std::vector<size_t>{});
       G = std::numeric_limits<int>::min();
-      current_statement__ = 154;
-      G = context__.vals_i("G")[(1 - 1)];
-      current_statement__ = 154;
-      stan::math::check_greater_or_equal(function__, "G", G, 1);
       current_statement__ = 155;
-      stan::math::validate_non_negative_index("y", "K", K);
+      G = context__.vals_i("G")[(1 - 1)];
+      current_statement__ = 155;
+      stan::math::check_greater_or_equal(function__, "G", G, 1);
       current_statement__ = 156;
+      stan::math::validate_non_negative_index("y", "K", K);
+      current_statement__ = 157;
       context__.validate_dims("data initialization", "y", "double",
         std::vector<size_t>{static_cast<size_t>(K)});
       y_data__ = Eigen::Matrix<double,-1,1>::Constant(K,
@@ -309,7 +312,7 @@ public:
       new (&y) Eigen::Map<Eigen::Matrix<double,-1,1>>(y_data__.data(), K);
       {
         std::vector<local_scalar_t__> y_flat__;
-        current_statement__ = 156;
+        current_statement__ = 157;
         y_flat__ = context__.vals_r("y");
         pos__ = 1;
         for (int sym1__ = 1; sym1__ <= K; ++sym1__) {
@@ -318,9 +321,9 @@ public:
           pos__ = (pos__ + 1);
         }
       }
-      current_statement__ = 157;
-      stan::math::validate_non_negative_index("v", "K", K);
       current_statement__ = 158;
+      stan::math::validate_non_negative_index("v", "K", K);
+      current_statement__ = 159;
       context__.validate_dims("data initialization", "v", "double",
         std::vector<size_t>{static_cast<size_t>(K)});
       v_data__ = Eigen::Matrix<double,-1,1>::Constant(K,
@@ -328,7 +331,7 @@ public:
       new (&v) Eigen::Map<Eigen::Matrix<double,-1,1>>(v_data__.data(), K);
       {
         std::vector<local_scalar_t__> v_flat__;
-        current_statement__ = 158;
+        current_statement__ = 159;
         v_flat__ = context__.vals_r("v");
         pos__ = 1;
         for (int sym1__ = 1; sym1__ <= K; ++sym1__) {
@@ -337,186 +340,195 @@ public:
           pos__ = (pos__ + 1);
         }
       }
-      current_statement__ = 158;
-      stan::math::check_greater_or_equal(function__, "v", v, 0);
       current_statement__ = 159;
-      stan::math::validate_non_negative_index("crit_v", "n_step", n_step);
+      stan::math::check_greater_or_equal(function__, "v", v, 0);
       current_statement__ = 160;
+      stan::math::validate_non_negative_index("crit_v", "n_step", n_step);
+      current_statement__ = 161;
       context__.validate_dims("data initialization", "crit_v", "double",
         std::vector<size_t>{static_cast<size_t>(n_step)});
       crit_v = std::vector<double>(n_step,
                  std::numeric_limits<double>::quiet_NaN());
-      current_statement__ = 160;
-      crit_v = context__.vals_r("crit_v");
       current_statement__ = 161;
-      stan::math::validate_non_negative_index("I", "K", K);
+      crit_v = context__.vals_r("crit_v");
       current_statement__ = 162;
+      stan::math::validate_non_negative_index("I", "K", K);
+      current_statement__ = 163;
       context__.validate_dims("data initialization", "I", "int",
         std::vector<size_t>{static_cast<size_t>(K)});
       I = std::vector<int>(K, std::numeric_limits<int>::min());
-      current_statement__ = 162;
-      I = context__.vals_i("I");
-      current_statement__ = 162;
-      stan::math::check_greater_or_equal(function__, "I", I, 1);
       current_statement__ = 163;
-      stan::math::validate_non_negative_index("grp", "K", K);
+      I = context__.vals_i("I");
+      current_statement__ = 163;
+      stan::math::check_greater_or_equal(function__, "I", I, 1);
       current_statement__ = 164;
+      stan::math::validate_non_negative_index("grp", "K", K);
+      current_statement__ = 165;
       context__.validate_dims("data initialization", "grp", "int",
         std::vector<size_t>{static_cast<size_t>(K)});
       grp = std::vector<int>(K, std::numeric_limits<int>::min());
-      current_statement__ = 164;
-      grp = context__.vals_i("grp");
-      current_statement__ = 164;
-      stan::math::check_greater_or_equal(function__, "grp", grp, 1);
-      current_statement__ = 164;
-      stan::math::check_less_or_equal(function__, "grp", grp, G);
       current_statement__ = 165;
+      grp = context__.vals_i("grp");
+      current_statement__ = 165;
+      stan::math::check_greater_or_equal(function__, "grp", grp, 1);
+      current_statement__ = 165;
+      stan::math::check_less_or_equal(function__, "grp", grp, G);
+      current_statement__ = 166;
       context__.validate_dims("data initialization", "one_sided", "int",
         std::vector<size_t>{});
       one_sided = std::numeric_limits<int>::min();
-      current_statement__ = 165;
+      current_statement__ = 166;
       one_sided = context__.vals_i("one_sided")[(1 - 1)];
-      current_statement__ = 165;
+      current_statement__ = 166;
       stan::math::check_greater_or_equal(function__, "one_sided", one_sided,
         0);
-      current_statement__ = 165;
-      stan::math::check_less_or_equal(function__, "one_sided", one_sided, 1);
       current_statement__ = 166;
+      stan::math::check_less_or_equal(function__, "one_sided", one_sided, 1);
+      current_statement__ = 167;
       context__.validate_dims("data initialization", "use_gap_prior", "int",
         std::vector<size_t>{});
       use_gap_prior = std::numeric_limits<int>::min();
-      current_statement__ = 166;
+      current_statement__ = 167;
       use_gap_prior = context__.vals_i("use_gap_prior")[(1 - 1)];
-      current_statement__ = 166;
+      current_statement__ = 167;
       stan::math::check_greater_or_equal(function__, "use_gap_prior",
         use_gap_prior, 0);
-      current_statement__ = 166;
+      current_statement__ = 167;
       stan::math::check_less_or_equal(function__, "use_gap_prior",
         use_gap_prior, 1);
-      current_statement__ = 167;
+      current_statement__ = 168;
       context__.validate_dims("data initialization", "use_inv_gamma_tau",
         "int", std::vector<size_t>{});
       use_inv_gamma_tau = std::numeric_limits<int>::min();
-      current_statement__ = 167;
+      current_statement__ = 168;
       use_inv_gamma_tau = context__.vals_i("use_inv_gamma_tau")[(1 - 1)];
-      current_statement__ = 167;
+      current_statement__ = 168;
       stan::math::check_greater_or_equal(function__, "use_inv_gamma_tau",
         use_inv_gamma_tau, 0);
-      current_statement__ = 167;
+      current_statement__ = 168;
       stan::math::check_less_or_equal(function__, "use_inv_gamma_tau",
         use_inv_gamma_tau, 1);
-      current_statement__ = 168;
+      current_statement__ = 169;
       context__.validate_dims("data initialization", "mu_sd", "double",
         std::vector<size_t>{});
       mu_sd = std::numeric_limits<double>::quiet_NaN();
-      current_statement__ = 168;
-      mu_sd = context__.vals_r("mu_sd")[(1 - 1)];
-      current_statement__ = 168;
-      stan::math::check_greater_or_equal(function__, "mu_sd", mu_sd, 0);
       current_statement__ = 169;
+      mu_sd = context__.vals_r("mu_sd")[(1 - 1)];
+      current_statement__ = 169;
+      stan::math::check_greater_or_equal(function__, "mu_sd", mu_sd, 0);
+      current_statement__ = 170;
       context__.validate_dims("data initialization", "tau_sd", "double",
         std::vector<size_t>{});
       tau_sd = std::numeric_limits<double>::quiet_NaN();
-      current_statement__ = 169;
-      tau_sd = context__.vals_r("tau_sd")[(1 - 1)];
-      current_statement__ = 169;
-      stan::math::check_greater_or_equal(function__, "tau_sd", tau_sd, 0);
       current_statement__ = 170;
+      tau_sd = context__.vals_r("tau_sd")[(1 - 1)];
+      current_statement__ = 170;
+      stan::math::check_greater_or_equal(function__, "tau_sd", tau_sd, 0);
+      current_statement__ = 171;
       context__.validate_dims("data initialization", "tau_alpha", "double",
         std::vector<size_t>{});
       tau_alpha = std::numeric_limits<double>::quiet_NaN();
-      current_statement__ = 170;
+      current_statement__ = 171;
       tau_alpha = context__.vals_r("tau_alpha")[(1 - 1)];
-      current_statement__ = 170;
+      current_statement__ = 171;
       stan::math::check_greater_or_equal(function__, "tau_alpha", tau_alpha,
         0);
-      current_statement__ = 171;
+      current_statement__ = 172;
       context__.validate_dims("data initialization", "tau_beta", "double",
         std::vector<size_t>{});
       tau_beta = std::numeric_limits<double>::quiet_NaN();
-      current_statement__ = 171;
-      tau_beta = context__.vals_r("tau_beta")[(1 - 1)];
-      current_statement__ = 171;
-      stan::math::check_greater_or_equal(function__, "tau_beta", tau_beta, 0);
       current_statement__ = 172;
+      tau_beta = context__.vals_r("tau_beta")[(1 - 1)];
+      current_statement__ = 172;
+      stan::math::check_greater_or_equal(function__, "tau_beta", tau_beta, 0);
+      current_statement__ = 173;
       context__.validate_dims("data initialization", "gap_meanlog", "double",
         std::vector<size_t>{});
       gap_meanlog = std::numeric_limits<double>::quiet_NaN();
-      current_statement__ = 172;
-      gap_meanlog = context__.vals_r("gap_meanlog")[(1 - 1)];
       current_statement__ = 173;
+      gap_meanlog = context__.vals_r("gap_meanlog")[(1 - 1)];
+      current_statement__ = 174;
       context__.validate_dims("data initialization", "gap_sdlog", "double",
         std::vector<size_t>{});
       gap_sdlog = std::numeric_limits<double>::quiet_NaN();
-      current_statement__ = 173;
+      current_statement__ = 174;
       gap_sdlog = context__.vals_r("gap_sdlog")[(1 - 1)];
-      current_statement__ = 173;
+      current_statement__ = 174;
       stan::math::check_greater_or_equal(function__, "gap_sdlog", gap_sdlog,
         0);
-      current_statement__ = 174;
+      current_statement__ = 175;
       context__.validate_dims("data initialization", "gap_min", "double",
         std::vector<size_t>{});
       gap_min = std::numeric_limits<double>::quiet_NaN();
-      current_statement__ = 174;
-      gap_min = context__.vals_r("gap_min")[(1 - 1)];
-      current_statement__ = 174;
-      stan::math::check_greater_or_equal(function__, "gap_min", gap_min, 0);
       current_statement__ = 175;
-      stan::math::validate_non_negative_index("sel_free", "G", G);
+      gap_min = context__.vals_r("gap_min")[(1 - 1)];
+      current_statement__ = 175;
+      stan::math::check_greater_or_equal(function__, "gap_min", gap_min, 0);
       current_statement__ = 176;
+      stan::math::validate_non_negative_index("sel_free", "G", G);
+      current_statement__ = 177;
       context__.validate_dims("data initialization", "sel_free", "int",
         std::vector<size_t>{static_cast<size_t>(G)});
       sel_free = std::vector<int>(G, std::numeric_limits<int>::min());
-      current_statement__ = 176;
+      current_statement__ = 177;
       sel_free = context__.vals_i("sel_free");
-      current_statement__ = 176;
+      current_statement__ = 177;
       stan::math::check_greater_or_equal(function__, "sel_free", sel_free, 0);
-      current_statement__ = 176;
+      current_statement__ = 177;
       stan::math::check_less_or_equal(function__, "sel_free", sel_free, 1);
-      current_statement__ = 177;
+      current_statement__ = 178;
+      context__.validate_dims("data initialization", "comp_prior_rate",
+        "double", std::vector<size_t>{});
+      comp_prior_rate = std::numeric_limits<double>::quiet_NaN();
+      current_statement__ = 178;
+      comp_prior_rate = context__.vals_r("comp_prior_rate")[(1 - 1)];
+      current_statement__ = 178;
+      stan::math::check_greater_or_equal(function__, "comp_prior_rate",
+        comp_prior_rate, 0);
+      current_statement__ = 179;
       mu_gap_1dim__ = std::numeric_limits<int>::min();
-      current_statement__ = 177;
+      current_statement__ = 179;
       mu_gap_1dim__ = (M - 1);
-      current_statement__ = 177;
+      current_statement__ = 179;
       stan::math::validate_non_negative_index("mu_gap", "M - 1",
         mu_gap_1dim__);
-      current_statement__ = 178;
+      current_statement__ = 180;
       stan::math::validate_non_negative_index("tau", "M", M);
-      current_statement__ = 179;
+      current_statement__ = 181;
       stan::math::validate_non_negative_index("omega_raw", "G", G);
-      current_statement__ = 180;
+      current_statement__ = 182;
       omega_raw_2dim__ = std::numeric_limits<int>::min();
-      current_statement__ = 180;
+      current_statement__ = 182;
       omega_raw_2dim__ = (n_step + 1);
-      current_statement__ = 180;
+      current_statement__ = 182;
       stan::math::validate_positive_index("omega_raw", "n_step + 1",
         omega_raw_2dim__);
-      current_statement__ = 181;
+      current_statement__ = 183;
       stan::math::validate_positive_index("theta", "M", M);
-      current_statement__ = 182;
+      current_statement__ = 184;
       stan::math::validate_non_negative_index("omega", "G", G);
-      current_statement__ = 183;
+      current_statement__ = 185;
       omega_2dim__ = std::numeric_limits<int>::min();
-      current_statement__ = 183;
+      current_statement__ = 185;
       omega_2dim__ = (n_step + 1);
-      current_statement__ = 183;
+      current_statement__ = 185;
       stan::math::validate_non_negative_index("omega", "n_step + 1",
         omega_2dim__);
-      current_statement__ = 184;
-      stan::math::validate_non_negative_index("mu", "M", M);
-      current_statement__ = 185;
-      stan::math::validate_non_negative_index("log_tau", "M", M);
       current_statement__ = 186;
-      stan::math::validate_non_negative_index("posterior_probs", "K", K);
+      stan::math::validate_non_negative_index("mu", "M", M);
       current_statement__ = 187;
-      stan::math::validate_non_negative_index("posterior_probs", "M", M);
+      stan::math::validate_non_negative_index("log_tau", "M", M);
       current_statement__ = 188;
-      stan::math::validate_non_negative_index("y_rep", "K", K);
+      stan::math::validate_non_negative_index("posterior_probs", "K", K);
       current_statement__ = 189;
-      stan::math::validate_non_negative_index("sd_rep", "K", K);
+      stan::math::validate_non_negative_index("posterior_probs", "M", M);
       current_statement__ = 190;
-      stan::math::validate_non_negative_index("avg_omega", "M", M);
+      stan::math::validate_non_negative_index("y_rep", "K", K);
       current_statement__ = 191;
+      stan::math::validate_non_negative_index("sd_rep", "K", K);
+      current_statement__ = 192;
+      stan::math::validate_non_negative_index("avg_omega", "M", M);
+      current_statement__ = 193;
       stan::math::validate_non_negative_index("theta_preselection", "M", M);
     } catch (const std::exception& e) {
       stan::lang::rethrow_located(e, locations_array__[current_statement__]);
@@ -658,24 +670,27 @@ public:
         current_statement__ = 112;
         lp_accum__.add(stan::math::dirichlet_lpdf<false>(theta,
                          stan::math::rep_vector(1, M)));
-        current_statement__ = 150;
+        current_statement__ = 113;
+        lp_accum__.add(((M * stan::math::log(comp_prior_rate)) -
+          stan::math::lgamma((M + 1))));
+        current_statement__ = 151;
         for (int i = 1; i <= K; ++i) {
-          current_statement__ = 113;
+          current_statement__ = 114;
           stan::math::validate_non_negative_index("lps", "M", M);
           Eigen::Matrix<local_scalar_t__,-1,1> lps =
             Eigen::Matrix<local_scalar_t__,-1,1>::Constant(M, DUMMY_VAR__);
-          current_statement__ = 114;
+          current_statement__ = 115;
           stan::model::assign(lps, log_theta, "assigning variable lps");
           int g = std::numeric_limits<int>::min();
-          current_statement__ = 115;
+          current_statement__ = 116;
           g = stan::model::rvalue(grp, "grp", stan::model::index_uni(i));
-          current_statement__ = 131;
+          current_statement__ = 132;
           if (stan::math::logical_eq(one_sided, 1)) {
-            current_statement__ = 122;
+            current_statement__ = 123;
             if (stan::math::logical_eq(n_step, 1)) {
-              current_statement__ = 120;
+              current_statement__ = 121;
               for (int m = 1; m <= M; ++m) {
-                current_statement__ = 116;
+                current_statement__ = 117;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -689,7 +704,7 @@ public:
                         stan::model::rvalue(tau, "tau",
                           stan::model::index_uni(m)), 2))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 117;
+                current_statement__ = 118;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -700,7 +715,7 @@ public:
                       stan::model::index_uni(
                         stan::model::rvalue(I, "I", stan::model::index_uni(i)))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 118;
+                current_statement__ = 119;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -746,11 +761,11 @@ public:
                   "assigning variable lps", stan::model::index_uni(m));
               }
             }
-            current_statement__ = 129;
+            current_statement__ = 130;
             if (stan::math::logical_eq(n_step, 2)) {
-              current_statement__ = 127;
+              current_statement__ = 128;
               for (int m = 1; m <= M; ++m) {
-                current_statement__ = 123;
+                current_statement__ = 124;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -764,7 +779,7 @@ public:
                         stan::model::rvalue(tau, "tau",
                           stan::model::index_uni(m)), 2))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 124;
+                current_statement__ = 125;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -775,7 +790,7 @@ public:
                       stan::model::index_uni(
                         stan::model::rvalue(I, "I", stan::model::index_uni(i)))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 125;
+                current_statement__ = 126;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -925,13 +940,13 @@ public:
               }
             }
           }
-          current_statement__ = 147;
+          current_statement__ = 148;
           if (stan::math::logical_eq(one_sided, 0)) {
-            current_statement__ = 138;
+            current_statement__ = 139;
             if (stan::math::logical_eq(n_step, 1)) {
-              current_statement__ = 136;
+              current_statement__ = 137;
               for (int m = 1; m <= M; ++m) {
-                current_statement__ = 132;
+                current_statement__ = 133;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -945,7 +960,7 @@ public:
                         stan::model::rvalue(tau, "tau",
                           stan::model::index_uni(m)), 2))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 133;
+                current_statement__ = 134;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -956,7 +971,7 @@ public:
                       stan::model::index_uni(
                         stan::model::rvalue(I, "I", stan::model::index_uni(i)))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 134;
+                current_statement__ = 135;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1106,11 +1121,11 @@ public:
                   "assigning variable lps", stan::model::index_uni(m));
               }
             }
-            current_statement__ = 145;
+            current_statement__ = 146;
             if (stan::math::logical_eq(n_step, 2)) {
-              current_statement__ = 143;
+              current_statement__ = 144;
               for (int m = 1; m <= M; ++m) {
-                current_statement__ = 139;
+                current_statement__ = 140;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1124,7 +1139,7 @@ public:
                         stan::model::rvalue(tau, "tau",
                           stan::model::index_uni(m)), 2))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 140;
+                current_statement__ = 141;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1135,7 +1150,7 @@ public:
                       stan::model::index_uni(
                         stan::model::rvalue(I, "I", stan::model::index_uni(i)))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 141;
+                current_statement__ = 142;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1416,7 +1431,7 @@ public:
               }
             }
           }
-          current_statement__ = 148;
+          current_statement__ = 149;
           lp_accum__.add(stan::math::log_sum_exp(lps));
         }
       }
@@ -1553,24 +1568,27 @@ public:
         current_statement__ = 112;
         lp_accum__.add(stan::math::dirichlet_lpdf<false>(theta,
                          stan::math::rep_vector(1, M)));
-        current_statement__ = 150;
+        current_statement__ = 113;
+        lp_accum__.add(((M * stan::math::log(comp_prior_rate)) -
+          stan::math::lgamma((M + 1))));
+        current_statement__ = 151;
         for (int i = 1; i <= K; ++i) {
-          current_statement__ = 113;
+          current_statement__ = 114;
           stan::math::validate_non_negative_index("lps", "M", M);
           Eigen::Matrix<local_scalar_t__,-1,1> lps =
             Eigen::Matrix<local_scalar_t__,-1,1>::Constant(M, DUMMY_VAR__);
-          current_statement__ = 114;
+          current_statement__ = 115;
           stan::model::assign(lps, log_theta, "assigning variable lps");
           int g = std::numeric_limits<int>::min();
-          current_statement__ = 115;
+          current_statement__ = 116;
           g = stan::model::rvalue(grp, "grp", stan::model::index_uni(i));
-          current_statement__ = 131;
+          current_statement__ = 132;
           if (stan::math::logical_eq(one_sided, 1)) {
-            current_statement__ = 122;
+            current_statement__ = 123;
             if (stan::math::logical_eq(n_step, 1)) {
-              current_statement__ = 120;
+              current_statement__ = 121;
               for (int m = 1; m <= M; ++m) {
-                current_statement__ = 116;
+                current_statement__ = 117;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1584,7 +1602,7 @@ public:
                         stan::model::rvalue(tau, "tau",
                           stan::model::index_uni(m)), 2))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 117;
+                current_statement__ = 118;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1595,7 +1613,7 @@ public:
                       stan::model::index_uni(
                         stan::model::rvalue(I, "I", stan::model::index_uni(i)))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 118;
+                current_statement__ = 119;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1641,11 +1659,11 @@ public:
                   "assigning variable lps", stan::model::index_uni(m));
               }
             }
-            current_statement__ = 129;
+            current_statement__ = 130;
             if (stan::math::logical_eq(n_step, 2)) {
-              current_statement__ = 127;
+              current_statement__ = 128;
               for (int m = 1; m <= M; ++m) {
-                current_statement__ = 123;
+                current_statement__ = 124;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1659,7 +1677,7 @@ public:
                         stan::model::rvalue(tau, "tau",
                           stan::model::index_uni(m)), 2))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 124;
+                current_statement__ = 125;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1670,7 +1688,7 @@ public:
                       stan::model::index_uni(
                         stan::model::rvalue(I, "I", stan::model::index_uni(i)))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 125;
+                current_statement__ = 126;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1820,13 +1838,13 @@ public:
               }
             }
           }
-          current_statement__ = 147;
+          current_statement__ = 148;
           if (stan::math::logical_eq(one_sided, 0)) {
-            current_statement__ = 138;
+            current_statement__ = 139;
             if (stan::math::logical_eq(n_step, 1)) {
-              current_statement__ = 136;
+              current_statement__ = 137;
               for (int m = 1; m <= M; ++m) {
-                current_statement__ = 132;
+                current_statement__ = 133;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1840,7 +1858,7 @@ public:
                         stan::model::rvalue(tau, "tau",
                           stan::model::index_uni(m)), 2))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 133;
+                current_statement__ = 134;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -1851,7 +1869,7 @@ public:
                       stan::model::index_uni(
                         stan::model::rvalue(I, "I", stan::model::index_uni(i)))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 134;
+                current_statement__ = 135;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -2001,11 +2019,11 @@ public:
                   "assigning variable lps", stan::model::index_uni(m));
               }
             }
-            current_statement__ = 145;
+            current_statement__ = 146;
             if (stan::math::logical_eq(n_step, 2)) {
-              current_statement__ = 143;
+              current_statement__ = 144;
               for (int m = 1; m <= M; ++m) {
-                current_statement__ = 139;
+                current_statement__ = 140;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -2019,7 +2037,7 @@ public:
                         stan::model::rvalue(tau, "tau",
                           stan::model::index_uni(m)), 2))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 140;
+                current_statement__ = 141;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -2030,7 +2048,7 @@ public:
                       stan::model::index_uni(
                         stan::model::rvalue(I, "I", stan::model::index_uni(i)))))),
                   "assigning variable lps", stan::model::index_uni(m));
-                current_statement__ = 141;
+                current_statement__ = 142;
                 stan::model::assign(lps,
                   (stan::model::rvalue(lps, "lps", stan::model::index_uni(m))
                   +
@@ -2311,7 +2329,7 @@ public:
               }
             }
           }
-          current_statement__ = 148;
+          current_statement__ = 149;
           lp_accum__.add(stan::math::log_sum_exp(lps));
         }
       }
