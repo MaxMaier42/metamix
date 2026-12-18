@@ -292,7 +292,7 @@ print(dominant, pars = c("mu", "tau", "theta", "theta_preselection", "omega"))
 Finally, we can test whether the model comparison in `vignette("nudging")` is
 robust when the two-component selection model is represented by the converged
 fit initialised in the mode that carries almost all posterior probability. The
-log marginal likelihoods of the other models are taken from the model
+bridge sampling results of the other models are taken from the model
 comparison table of that vignette.
 
 

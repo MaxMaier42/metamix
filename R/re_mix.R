@@ -40,6 +40,11 @@
 #'   `tau_prior = "inv_gamma"`). Defaults to `0.15`.
 #' @param prior_only if `TRUE`, the data are ignored and the prior distribution
 #'   is sampled instead (useful for prior predictive checks).
+#' @param comp_prior_rate rate of the Poisson prior on the number of mixture
+#'   components `M`, either `0.5` (default) or `1`. It does not change the
+#'   posterior distribution of the parameters, only the marginal likelihood
+#'   obtained by bridge sampling, when comparing different numbers of mixture
+#'   components. See the section 'Model comparison' in `vignette("nudging")`.
 #' @param ... further arguments passed to [rstan::sampling()], e.g. `chains`,
 #'   `iter`, `cores`, `seed`, `refresh` or `control`.
 #'
@@ -107,12 +112,16 @@ re_mix <- function(y, sd, M, mu_sd = 1, tau_sd = 0.2,
                    tau_prior = c("half_normal", "inv_gamma"),
                    gap_meanlog = log(0.2), gap_sdlog = 0.3, gap_min = 0,
                    tau_alpha = 2.5, tau_beta = 0.15,
-                   prior_only = FALSE, ...){
+                   prior_only = FALSE, comp_prior_rate = 0.5, ...){
   mean_prior <- match.arg(mean_prior)
   tau_prior  <- match.arg(tau_prior)
   use_gap_prior     <- as.integer(mean_prior == "gap")
   use_inv_gamma_tau <- as.integer(tau_prior == "inv_gamma")
 
+  if(!is.numeric(comp_prior_rate) || length(comp_prior_rate) != 1 ||
+     !(comp_prior_rate %in% c(0.5, 1))){
+    stop("comp_prior_rate must be 0.5 or 1.")
+  }
   if(mu_sd <= 0){
     stop("mu_sd must be > 0.")
   }
@@ -127,6 +136,10 @@ re_mix <- function(y, sd, M, mu_sd = 1, tau_sd = 0.2,
   }
   if(gap_min < 0){
     stop("gap_min must be >= 0.")
+  }
+  # gap_min only applies to the gap prior
+  if(mean_prior != "gap"){
+    gap_min <- 0
   }
   if(!is.numeric(M) || length(M) != 1 || is.na(M) || M < 1 || M != round(M)){
     stop("M must be a single positive integer.")
@@ -159,7 +172,8 @@ re_mix <- function(y, sd, M, mu_sd = 1, tau_sd = 0.2,
                    tau_beta = tau_beta,
                    gap_meanlog = gap_meanlog,
                    gap_sdlog = gap_sdlog,
-                   gap_min = gap_min)
+                   gap_min = gap_min,
+                   comp_prior_rate = comp_prior_rate)
   out <- rstan::sampling(stanmodels$random_effects_mix, data = standata, ...)
   return(out)
 }

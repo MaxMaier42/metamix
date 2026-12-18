@@ -1,10 +1,10 @@
 ## R CMD check results
 
-0 errors | 0 warnings | 2 notes
+0 errors | 0 warnings | 0 notes
 
-* This is a new submission.
-* "unable to verify current time" is a local network/clock quirk of the
-  machine the check was run on.
+* This is an update of metamixr 0.1.0 (see NEWS.md): the priors are now
+  normalised for all prior settings and a prior on the number of mixture
+  components is made explicit through the new argument `comp_prior_rate`.
 
 ## Notes for the reviewers
 

@@ -89,11 +89,16 @@ sel_mix <- function(y, sd, M, steps = c(0.9, 0.95), one_sided = TRUE,
                     tau_prior = c("half_normal", "inv_gamma"),
                     gap_meanlog = log(0.2), gap_sdlog = 0.3, gap_min = 0,
                     tau_alpha = 2.5, tau_beta = 0.15,
-                    prior_only = FALSE, ...){
+                    prior_only = FALSE, comp_prior_rate = 0.5, ...){
   mean_prior <- match.arg(mean_prior)
   tau_prior  <- match.arg(tau_prior)
   use_gap_prior     <- as.integer(mean_prior == "gap")
   use_inv_gamma_tau <- as.integer(tau_prior == "inv_gamma")
+
+  if(!is.numeric(comp_prior_rate) || length(comp_prior_rate) != 1 ||
+     !(comp_prior_rate %in% c(0.5, 1))){
+    stop("comp_prior_rate must be 0.5 or 1.")
+  }
 
   n_step <- length(steps)
   if(!(n_step == 1 | n_step == 2)){
@@ -123,6 +128,10 @@ sel_mix <- function(y, sd, M, steps = c(0.9, 0.95), one_sided = TRUE,
   }
   if(gap_min < 0){
     stop("gap_min must be >= 0.")
+  }
+  # gap_min only applies to the gap prior
+  if(mean_prior != "gap"){
+    gap_min <- 0
   }
 
   if(steps[1] <= .5 & !one_sided){
@@ -171,7 +180,8 @@ sel_mix <- function(y, sd, M, steps = c(0.9, 0.95), one_sided = TRUE,
                    tau_beta = tau_beta,
                    gap_meanlog = gap_meanlog,
                    gap_sdlog = gap_sdlog,
-                   gap_min = gap_min)
+                   gap_min = gap_min,
+                   comp_prior_rate = comp_prior_rate)
   out <- rstan::sampling(stanmodels$selection_mix, data = standata, ...)
   return(out)
 }

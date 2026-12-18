@@ -1,6 +1,6 @@
 Package: metamixr
 Title: Bayesian Meta-Analytic Mixture Modelling
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("Maximilian", "Maier", email = "maximilianmaier0401@gmail.com",
            role = c("aut", "cre"), comment = c(ORCID = "0000-0002-9873-6096")),
@@ -13,7 +13,7 @@ Description: Fits Bayesian random-effects meta-analytic mixture models in which
     selection model for all studies or with separate selection models for
     groups of studies. Models are estimated by Hamiltonian Monte Carlo using
     'rstan' and returned as 'stanfit' objects, so posterior summaries,
-    posterior predictive checks and marginal likelihoods for model comparison
+    posterior predictive checks and model comparison by bridge sampling
     (via 'bridgesampling') are readily available. Also includes a data
     simulator and the nudging meta-analysis data of Mertens et al. (2022)
     <doi:10.1073/pnas.2107346118>.

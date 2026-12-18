@@ -19,6 +19,7 @@ data {
   real<lower=0> gap_sdlog; // log-scale SD of repulsive lognormal gap prior (used when use_gap_prior = 1)
   real<lower=0> gap_min; // hard lower floor on the gaps between adjacent means (0 = no floor)
   array[G] int<lower=0, upper=1> sel_free; // 1 = selection model estimated for this group; 0 = no publication bias (omega fixed to 1)
+  real<lower=0> comp_prior_rate; // rate of the Poisson prior on the number of components M
 }
 
 parameters {
@@ -57,19 +58,24 @@ model {
       target += -(M - 1) * lognormal_lccdf(gap_min | gap_meanlog, gap_sdlog);
   } else {
     // independent normal on each (ordered) mean; reproduces ordered[M] mu ~ normal
-    target += normal_lpdf(mu | 0, mu_sd);
+    // the ordered region holds 1/M! of the mass of M independent normals
+    target += normal_lpdf(mu | 0, mu_sd) + lgamma(M + 1);
   }
 
   // --- prior on the heterogeneity SD tau ---
   if (use_inv_gamma_tau == 1) {
     target += inv_gamma_lpdf(tau | tau_alpha, tau_beta);
   } else {
-    target += normal_lpdf(tau | 0, tau_sd); // half-normal (tau constrained > 0)
+    // half-normal: a normal restricted to tau > 0 holds half the mass per component
+    target += normal_lpdf(tau | 0, tau_sd) + M * log(2);
   }
 
   for (g in 1:G)
     target += dirichlet_lpdf(omega_raw[g] | rep_vector(1, n_step+1));
   target += dirichlet_lpdf(theta | rep_vector(1, M));
+
+  // --- prior on the number of components M: Poisson(comp_prior_rate) weight ---
+  target += M * log(comp_prior_rate) - lgamma(M + 1);
 
   // Model for observed data
   for (i in 1:K) {

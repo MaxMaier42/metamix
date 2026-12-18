@@ -18,6 +18,17 @@ test_that("re_mix rejects invalid data and settings", {
   expect_error(re_mix(y, sd, M = 1, mean_prior = "other"), "arg")
 })
 
+test_that("comp_prior_rate must be 0.5 or 1", {
+  grp <- c(1, 1, 2, 2, 2)
+  expect_error(re_mix(y, sd, M = 1, comp_prior_rate = 2), "comp_prior_rate must be 0.5 or 1")
+  expect_error(re_mix(y, sd, M = 1, comp_prior_rate = 0), "comp_prior_rate must be 0.5 or 1")
+  expect_error(re_mix(y, sd, M = 1, comp_prior_rate = c(0.5, 1)), "comp_prior_rate must be 0.5 or 1")
+  expect_error(re_mix(y, sd, M = 1, comp_prior_rate = "0.5"), "comp_prior_rate must be 0.5 or 1")
+  expect_error(re_mix(y, sd, M = 1, comp_prior_rate = NA), "comp_prior_rate must be 0.5 or 1")
+  expect_error(sel_mix(y, sd, M = 1, comp_prior_rate = 0.7), "comp_prior_rate must be 0.5 or 1")
+  expect_error(sel_flexpb(y, sd, grp, M = 1, comp_prior_rate = 0.7), "comp_prior_rate must be 0.5 or 1")
+})
+
 test_that("sel_mix rejects invalid steps and data", {
   expect_error(sel_mix(y, sd, M = 1, steps = c(0.9, 0.95, 0.975)), "one or two steps")
   expect_error(sel_mix(y, sd, M = 1, steps = c(0.95, 0.9)), "strictly increasing")

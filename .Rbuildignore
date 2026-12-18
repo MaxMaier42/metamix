@@ -13,3 +13,4 @@
 ^data-raw$
 ^vignettes/.*\.Rmd\.orig$
 ^vignettes/precompute\.R$
+^scratch$

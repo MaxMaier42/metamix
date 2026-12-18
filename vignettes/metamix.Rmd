@@ -194,9 +194,11 @@ is larger than `theta` because its studies are less likely to be published.
 
 ## Comparing models
 
-The Stan programs keep all normalising constants, so the marginal likelihood
-of the data under each model can be estimated with the bridgesampling package
-(Gronau, Singmann, & Wagenmakers, 2020) and used for model selection.
+The Stan programs keep all normalising constants, so the models can be
+compared with the bridgesampling package (Gronau, Singmann, & Wagenmakers,
+2020). Note that by default a Poisson prior with rate 0.5 on the number of
+components (Nobile, 2005) is applied inside the Stan models, penalising models
+with more mixture components; see `vignette("nudging")` for details.
 
 
 ``` r
@@ -321,3 +323,6 @@ Software*, 92(10), 1--29. https://doi.org/10.18637/jss.v092.i10
 
 Maier, M. (2026). Addressing heterogeneity with Bayesian meta-analytic
 mixture modelling. *PsyArXiv*. https://doi.org/10.31234/osf.io/nkyqm_v2
+
+Nobile, A. (2005). Bayesian finite mixtures: a note on prior specification
+and posterior computation. *arXiv*. https://doi.org/10.48550/arXiv.0711.0458

@@ -9,7 +9,7 @@ skip_if_not_slow <- function() {
               "set METAMIX_SLOW_TESTS = \"true\" to run the slow tests")
 }
 
-# posterior model probabilities (equal prior probabilities) from bridge sampling
+# Posterior model probabilities from bridge sampling.
 model_probs <- function(fits) {
   logml <- sapply(fits, function(f) bridgesampling::bridge_sampler(f, silent = TRUE)$logml)
   p <- exp(logml - max(logml))

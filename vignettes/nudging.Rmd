@@ -120,7 +120,11 @@ transitions.
 
 ## Model comparison
 
-To estimate the posterior probability of each model given the data, we can use bridgesampling to estimate each model's marginal likelihood.
+To estimate the posterior probability of each model given the data, we use bridgesampling.
+The log density of every model includes a Poisson prior on the number of components `M`
+(argument `comp_prior_rate`, by default `0.5`),
+so the value returned by `bridge_sampler()` is the marginal likelihood of the data multiplied by the prior weight `0.5^M / M!` of the model.
+Normalising these values gives the posterior model probabilities under this prior.
 
 
 ``` r
@@ -141,8 +145,26 @@ round(cbind(logml = logml, post_prob = post_prob), 3)
 ```
 
 Every model without selection is decisively rejected, and among the
-selection models the data favour three or four components, with the evidence
-split almost evenly between the two.
+selection models the data favour three or four components, with the posterior
+probability split almost evenly between the two.
+
+The comparison between models with different numbers of components depends on
+the prior on `M`. As a robustness check we can use the less conservative
+Poisson(1) prior (Nobile, 2005; `comp_prior_rate = 1`). It adds `M * log(2)`
+to the log values, so the models do not need to be refitted:
+
+
+``` r
+M <- rep(1:M_max, times = 2)
+logml_rate1 <- logml + M * log(2)
+exp(logml_rate1 - max(logml_rate1)) / sum(exp(logml_rate1 - max(logml_rate1)))
+```
+
+This changes the posterior probabilities of the three- and four-component
+selection models from 0.54 and 0.46 to about 0.37 and 0.63, so the data do not
+clearly distinguish between three and four components. Below we inspect the
+three-component model, which has the highest posterior probability under the
+default prior.
 
 ## Inspecting the selected model
 
@@ -242,3 +264,6 @@ effectiveness of nudging: A meta-analysis of choice architecture
 interventions across behavioral domains. *Proceedings of the National
 Academy of Sciences*, 119(1), e2107346118.
 https://doi.org/10.1073/pnas.2107346118
+
+Nobile, A. (2005). Bayesian finite mixtures: a note on prior specification
+and posterior computation. *arXiv*. https://doi.org/10.48550/arXiv.0711.0458
